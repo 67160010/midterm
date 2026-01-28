@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Grade Calculator</title>
+
+  <style>
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 400px;
+      font-family: sans-serif;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    label {
+      width: 140px;
+    }
+
+    input {
+      flex: 1;
+      padding: 10px;
+      border: 2px solid #999;
+      border-radius: 5px;
+    }
+
+    input:focus {
+      background-color: #f2f8ff;
+      border-color: #1e90ff;
+      outline: none;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 5px;
+      color: white;
+    }
+
+    #btn-calculate {
+      background-color: #1e90ff;
+    }
+
+    #btn-clear {
+      background-color: #888;
+    }
+
+    #result-container {
+      display: none;
+      background-color: #e9fbe9;
+      border-left: 4px solid #2e8b57;
+      padding: 15px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h3>Student Grade System</h3>
+
+  <div class="container">
+
+    <div class="row">
+      <label>Student Name</label>
+      <input id="student-name">
+    </div>
+
+    <div class="row">
+      <label>Subject</label>
+      <input id="subject-name">
+    </div>
+
+    <div class="row">
+      <label>Midterm</label>
+      <input id="midterm-score" type="text">
+    </div>
+
+    <div class="row">
+      <label>Final</label>
+      <input id="final-score" type="text">
+    </div>
+
+    <div class="row">
+      <label>Assignment</label>
+      <input id="assignment-score" type="text">
+    </div>
+
+    <div class="button-group">
+      <button id="btn-calculate">Calculate Grade</button>
+      <button id="btn-clear">Clear</button>
+    </div>
+
+    <div id="result-container">
+      <p>Total Score: <span id="total-score">0</span></p>
+      <p>Final Grade: <span id="final-grade">-</span></p>
+      <p>Status: <span id="pass-status">-</span></p>
+    </div>
+
+  </div>
+
+</body>
+</html>
