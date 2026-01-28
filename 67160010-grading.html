@@ -5,6 +5,12 @@
   <title>Grade Calculator</title>
 
   <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
 
     .container {
       display: flex;
@@ -69,47 +75,49 @@
 
 <body>
 
-  <h3>Student Grade System</h3>
+  <div>
+    <h3>Student Grade System</h3>
 
-  <div class="container">
+    <div class="container">
+      <div class="row">
+        <label>Student Name</label>
+        <input id="student-name">
+      </div>
 
-    <div class="row">
-      <label>Student Name</label>
-      <input id="student-name">
+      <div class="row">
+        <label>Subject</label>
+        <input id="subject-name">
+      </div>
+
+      <div class="row">
+        <label>Midterm</label>
+        <input id="midterm-score" type="text">
+      </div>
+
+      <div class="row">
+        <label>Final</label>
+        <input id="final-score" type="text">
+      </div>
+
+      <div class="row">
+        <label>Assignment</label>
+        <input id="assignment-score" type="text">
+      </div>
+
+      <div class="button-group">
+        <button id="btn-calculate">Calculate Grade</button>
+        <button id="btn-clear">Clear</button>
+      </div>
+
+      <div id="result-container">
+        <p>Total Score: <span id="total-score">0</span></p>
+        <p>Final Grade: <span id="final-grade">-</span></p>
+        <p>Status: <span id="pass-status">-</span></p>
+      </div>
     </div>
-
-    <div class="row">
-      <label>Subject</label>
-      <input id="subject-name">
-    </div>
-
-    <div class="row">
-      <label>Midterm</label>
-      <input id="midterm-score" type="text">
-    </div>
-
-    <div class="row">
-      <label>Final</label>
-      <input id="final-score" type="text">
-    </div>
-
-    <div class="row">
-      <label>Assignment</label>
-      <input id="assignment-score" type="text">
-    </div>
-
-    <div class="button-group">
-      <button id="btn-calculate">Calculate Grade</button>
-      <button id="btn-clear">Clear</button>
-    </div>
-
-    <div id="result-container">
-      <p>Total Score: <span id="total-score">0</span></p>
-      <p>Final Grade: <span id="final-grade">-</span></p>
-      <p>Status: <span id="pass-status">-</span></p>
-    </div>
-
   </div>
 
+  <script src="JavaScript.js"></script>
 </body>
 </html>
+
